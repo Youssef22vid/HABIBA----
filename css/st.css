@@ -1,0 +1,277 @@
+/* font */
+h1, h2, h3, h4, h5, h6 {
+ font-family: "Montserrat", sans-serif;
+ font-weight: 800;
+font-size: 18px;
+}
+body{
+font-family: "Poppins", sans-serif;
+}
+/* end font */
+h3{
+    padding: 0px;
+    margin: 0px;
+}
+
+/* home */
+#home{
+    background-image: linear-gradient(rgba(0,0,0,0.4)),url(../imgs/portfolio/e0dd0e47-8e6e-43f0-8632-e4e2a7154c87.jpeg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+  
+}
+.navbar .nav-link {
+  position: relative;
+}
+
+.navbar .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;     
+  background-color: currentColor; 
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.navbar .nav-link:hover::after,
+.navbar .nav-link.active::after {
+  transform: scaleX(1);
+}
+
+.social-icon span {
+    font-size: 14px;
+    width: 50px ;
+    height: 50px;
+    line-height: 35px;
+    border-radius: 50%;
+     background: rgba(0, 0, 0, 0.3);
+}
+
+/* abote */
+
+.progress {
+  height: 25px; 
+}
+
+
+.progress-bar{
+    padding: 10px 20px;
+}
+
+/* Services */
+.card-icon{
+ width: 100px;
+  height: 100px;
+  border: 5px solid #f4f4f4;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease-in-out;
+ background-color:#f4f4f4 ;
+  margin: 0 auto;
+
+}
+.ingerr:hover .card-icon{
+background-color:black ;
+color: #f4f4f4;
+}
+
+
+/*works  */
+
+.Portfolio{
+    overflow: hidden;
+}
+
+.Portfolio:hover .layer{
+
+top: 0;
+}
+
+.Portfolio:hover img{
+    transform: scale(1.2);
+}
+.Portfolio img{
+    transition: all 0.4s;
+}
+
+ .layer{
+background-image: linear-gradient(rgba(0, 0, 0, 0.7),rgba(0, 0, 0, 0.7));
+ top: 100%;
+ left: 0;
+ width: 100%;
+ height: 100%;
+ color:white;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+flex-direction: column;
+transition: all 0.4s;
+ }
+
+
+.Portfolio-icon{
+ width: 40px;
+  height: 40px;
+  
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease-in-out;
+ color: white;
+ background-color: black;
+  margin: 0 auto;
+}
+.Portfolio-icon:hover{
+    background-color: white;
+    color: black;
+}
+
+
+/* Clients */
+.carousel-indicators [data-bs-target] {
+    background-color: #d6d6d6;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+}
+
+
+
+
+/* Team */
+.overlay {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  right: 5px;
+  bottom: 5px;
+  background: rgba(255, 255, 255, 0.9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  opacity: 0;
+  transition: all 0.5s ease-in-out;
+  transform: rotateY(180deg); 
+  backface-visibility: hidden; 
+}
+
+.card:hover .overlay {
+  opacity: 1;
+  transform: rotateY(0deg); 
+}
+
+
+.overlay .social-icons {
+  transform: rotateY(0deg); 
+}
+.social-icons {
+  display: flex;
+  
+  gap: 15px;             
+}
+
+
+
+.btn-cv{
+    padding: 10px 30px;
+    
+}
+.btn-cv:hover{
+    background-color: white !important ;  
+    color: black !important;  
+
+}
+.btn-con{
+   padding: 10px 30px;
+}
+.btn-con:hover{
+    background-color: black !important ;  
+    color: white !important;
+}
+.nav-link {
+    color: black !important;
+    font-size: larger;
+   
+}
+/* Clients */
+.img100{
+width: 100%;
+width: 130px;
+height: 130px;
+}
+
+
+.kkkk{
+    background-color: #f7f7f7;
+}
+
+
+.mmmms2{
+    
+    padding: 100px ;
+}
+
+
+
+.John{
+    background-color:#5b5b5b;
+}
+.ptn-submit{
+    padding: 10px 40px;
+}
+/* end */
+.colorp{
+    color:#5e5e4b;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* team */
+
+
+   .team {
+  padding: 60px 0;
+}
+.team h2 {
+  font-weight: bold;
+  margin-bottom: 40px;
+}
+.team .card {
+  border: none;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+.team .card img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+}
+
+.img-container {
+  position: relative;
+  overflow: hidden;
+}
+.img-container img {
+  display: block;
+  transition: transform 0.5s ease;
+}
+.card:hover img {
+  transform: scale(1.1); 
+}
